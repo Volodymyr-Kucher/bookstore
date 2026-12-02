@@ -27,6 +27,13 @@ curl -i -X POST http://localhost:8080/api/books \
   -d '{"title":"Нова книга","author":"Автор","price":199.00,"year":2024,"genre":"Проза","coverUrl":"/covers/x.jpg","description":"Опис нової книги"}'
 ```
 
+## POST — невалідні дані → 400 Bad Request
+```bash
+curl -i -X POST http://localhost:8080/api/books \
+  -H "Content-Type: application/json" \
+  -d '{"title":"","author":"","price":-10}'
+```
+
 ## PUT — оновити книгу (200 / 404)
 ```bash
 curl -i -X PUT http://localhost:8080/api/books/1 \

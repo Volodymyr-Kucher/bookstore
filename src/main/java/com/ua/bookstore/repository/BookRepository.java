@@ -11,4 +11,5 @@ public interface BookRepository {
     Optional<Book> findById(Long id);
     Book save(Book book);
     boolean deleteById(Long id);
+    void deleteAll();
 }
